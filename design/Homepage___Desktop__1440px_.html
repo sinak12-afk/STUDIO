@@ -1,0 +1,879 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature of Beauty Studio — Capturing Beauty. Creating Stories.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="967742bd9b9e4ede===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cinematic-black': '#080808',
+        'charcoal': '#141414',
+        'electric-orange': '#FF6B35',
+        'champagne-gold': '#E8C078',
+        'soft-grey': '#A1A1AA',
+        'primary': '#FF6B35',
+        'on-primary': '#080808',
+        'primary-container': '#390C00',
+        'on-primary-container': '#FFDBD0',
+        'secondary': '#E8C078',
+        'on-secondary': '#080808',
+        'secondary-container': '#271900',
+        'on-secondary-container': '#FFDEA7',
+        'surface': '#080808',
+        'surface-container-low': '#0F0F0F',
+        'surface-container': '#141414',
+        'surface-container-high': '#1C1B1B',
+        'surface-container-highest': '#262525',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#313030',
+        'outline-variant': '#222121',
+        'error': '#FF5449',
+        'on-error': '#080808',
+        'success': '#4ADE80',
+        'on-success': '#080808',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .film-grain-overlay {
+      background-image: repeating-radial-gradient(circle at 0 0, rgba(255,255,255,0.03) 0, rgba(255,255,255,0.03) 1px, transparent 1px, transparent 4px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-colors duration-surface-enter bg-transparent border-b border-transparent">
+      <div class="max-w-[1440px] mx-auto px-12 h-20 flex items-center justify-between gap-8">
+        <a href="#hero" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+          <span class="w-11 h-11 rounded-full overflow-hidden border border-secondary bg-on-surface p-0.5 flex items-center justify-center shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2HxSUrezNDWg_s9yRXO8lC3Y07mM2D0i_EP-Ri_NmLUiL8cOD1iLMQ3MnqD66XUDssOdj_v_Ufc_uv3UjqMwcEg3PpmTmm-i2oMx7YCGZ3x3vMvXE1KpukJVeYaoeTFN8VJdaN2BQ49ABL9PxsuwkUMGnrYeYcyqKRswRLtJyRNXnFwC1SN29md3iIu_T8bJreZx5JHr4PBt-wHQJadEjVRDRoYzjOURRSab8Pnzh59nt5AUNKz5Rmg" alt="Nature of Beauty Studios Logo" class="w-full h-full object-contain" data-stitch-original-src="5e7ce207f6b2046b===../../uploads/nature-of-beauty-studios-png-1-1320ad.png">
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface leading-none">Nature of Beauty</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase tracking-widest">Studio · Bengaluru</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-8">
+          <a href="#hero" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About Us</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Services</a>
+          <a href="#portfolio" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Portfolio</a>
+          <a href="#process" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Process</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg">Let&#39;s Talk</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Full-Screen Cinematic Hero Section -->
+      <section id="hero" class="relative min-h-[880px] flex items-end pb-20 pt-32 overflow-hidden bg-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtKvFbj7AC5r2dzjqKkHmSa2ywlAh_YWGNyh2-l5SYO1z8bhaAwwZrMAvXGtbrwncjQfRoNOXEpfLvRm6Ac6SSxt21Pnj6UpL6qPCNVYCTwbdOT6wxKUNh1qRqon-MCzAmTU1IJYMC9fHpNcRx2Wb1ol49BF89FPyFk3FbXuzPT7PYI9dLk0MUlK_PL_5IY-bgSLASe3uBBqY7ZbKoToFr2HODkQkTLIhSF2xPJjbjJqDbVE_Ua3k02Q" alt="Behind-the-scenes cinema camera and studio lighting at Nature of Beauty Studio" class="absolute inset-0 w-full h-full object-cover object-center opacity-70" data-stitch-original-src="b90823072202bc35===../../images/hero_showreel_bg.jpg">
+        <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/75 to-surface/50"></div>
+        <div class="absolute inset-0 film-grain-overlay pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-[1440px] mx-auto w-full px-12 grid grid-cols-12 gap-8 items-end">
+          <div class="col-span-9 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start rounded-full border border-outline bg-surface-container px-4 py-1.5">
+              <span class="w-2 h-2 rounded-full bg-primary"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Capturing Beauty. Creating Stories.</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl text-on-surface text-balance uppercase">
+              WE DON&#39;T JUST CAPTURE.<br>
+              WE <span class="text-primary">CREATE STORIES.</span>
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+              From powerful films and stunning photography to immersive motion graphics, we transform your ideas into unforgettable visual experiences.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#portfolio" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Explore Our Work</span>
+              </a>
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full border border-outline bg-surface-container text-on-surface px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+                <span data-design-text-token="label-lg">Start a Project</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-span-3 flex flex-col items-end justify-end gap-8">
+            <button type="button" onclick="openShowreelModal()" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Play Studio Showreel" class="group flex items-center gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-full p-2">
+              <span class="w-16 h-16 rounded-full border border-primary bg-surface-container flex items-center justify-center shrink-0 transition-transform duration-state-change group-hover:scale-105 group-hover:bg-primary group-hover:text-on-primary">
+                <span class="material-symbols-outlined text-[28px]" aria-hidden="true">play_arrow</span>
+              </span>
+              <span class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Watch Showreel</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Studio Reel · 4K</span>
+              </span>
+            </button>
+
+            <a href="#about" class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Scroll to explore</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">south</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. About Us (Split Screen) -->
+      <section id="about" class="py-section-lg border-t border-outline-variant bg-surface">
+        <div class="max-w-[1440px] mx-auto px-12 grid grid-cols-12 gap-12 items-center">
+          <div class="col-span-6 relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjka5V6hV4b-5a_qCrtdQA34g-D3NxIxuLknRP0ZgkM4IMYgZUDg5IF0M47I0OLT6k0XuPpOhGvdvkQf2gke5jE-DGP2ihO0WqHOF72cvOB1qgqEhGRiL3zbuVgnZRPfp9t0uidKAmRDwDI58PJdesDq1IXOqXbXtIanTHcSc6zMazed7wE-bDIS7iE_waYvKKH842h50t6yTaJVG3nBSofOOGrZWNb6vuIvtYx_zAqR8-rnVwBOfpObQ" alt="Behind-the-scenes cinema production at Nature of Beauty Studio Bengaluru" class="w-full h-[540px] object-cover" data-stitch-original-src="a1e1a07b31c29dc4===../../images/about_studio_bts.jpg">
+            <div class="absolute bottom-6 left-6 right-6 rounded-md bg-surface/95 border border-outline-variant p-4 flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Bengaluru Production House</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cinema · Photo · Post</span>
+            </div>
+          </div>
+
+          <div class="col-span-6 flex flex-col gap-8">
+            <div class="flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">About Us</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">Where Creativity Meets the Lens.</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Nature of Beauty Studio is a multidisciplinary creative studio bringing ideas to life through photography, filmmaking, animation and digital content. We combine artistic vision, technical expertise and powerful storytelling to create visuals that connect, inspire and leave a lasting impression.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container border border-outline-variant p-5 flex items-start gap-3">
+                <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">auto_stories</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-on-surface">Creative Storytelling</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Narratives shaped for emotional resonance.</p>
+                </div>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container border border-outline-variant p-5 flex items-start gap-3">
+                <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">movie</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-on-surface">Professional Production</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cinema-grade optics, lighting, and crew.</p>
+                </div>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container border border-outline-variant p-5 flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary text-[22px] shrink-0" aria-hidden="true">center_focus_strong</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-on-surface">Attention to Detail</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Frame-accurate grading and composition.</p>
+                </div>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container border border-outline-variant p-5 flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary text-[22px] shrink-0" aria-hidden="true">layers</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-on-surface">End-to-End Solutions</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">From initial concept to final master.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Our Services (10-Card Interactive Grid) -->
+      <section id="services" class="py-section-lg border-t border-outline-variant bg-surface-container-low">
+        <div class="max-w-[1440px] mx-auto px-12 flex flex-col gap-12">
+          <div class="flex items-end justify-between gap-8">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Our Services</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">One Studio. Endless Creative Possibilities.</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">Everything you need to bring your vision to life.</p>
+            </div>
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full border border-outline bg-surface-container text-on-surface px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+              <span data-design-text-token="label-lg">Discuss a Brief</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-5 gap-5">
+            <!-- 1. Video Editing -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPUQV60VtoE15p6OmsfkFe86LmESKJaYwS_3LIgFHOYi_aW25Ehj_8RJtfyX0ML54ZI0m3FkD9qbulz6SPv3YDfP_wFa0CVxGFcRdKbdOPLT4_UEUiaPlQoWcVkIGHoanwg9vkSznRAXwnWa-mTIWZ-xsKqrNbIF6kZMy8RpRZm6ADocMi6v72VaQrMX09I1dk-0vu3rrtpf1YJEeUTc3Y_GZxrnF3A-Iizdy-xr2VRxpXHZn-A8K99eMlRkuHCA" alt="Video Editing post-production suite" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="8a82af7418e621e2===../../images/service_video_editing.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">content_cut</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Video Editing</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Editing &amp; Storytelling — post-production crafted for pacing and impact.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-primary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 2. Videography -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDY1HfLtvYQ37PMbSLmrNHyVXLmq8RNEOf-wpQVsgToufiTsMmt_GCubLKGp2z5BA55aSWG6yF-NvLtENXuFDijBb102VD_V2vqZuWiz3TszT4cKqncNtyu5KkVYeeeWO7a2TPd1xeaOvUblD5vi23-D3wHtmuyC6JHNMet6hH_5mXb5rAbzxEdeQQdxwWIaYmZzI_tChdZxVv9npHJX3SGA8xfgj0qw8Rv6hcnooSk831VMxSJEzc3gyLM5rI" alt="Videography gimbal shoot" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="cc6794a50b5330cc===../../images/service_videography.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">videocam</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Videography</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Professional Video Shooting for brands, events, and creative projects.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-primary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 3. Motion Graphics -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-secondary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoK_SLt8xkcSR71IvhNlpF23Sf7jNn-yGv_NrC6tWTYJZXveyxfhA3Ow3yvOxdX_8WDdL7X29315_ozKNFdKXoexv9VfFR6aLq4UhXBaj6qdljuEPi3HavqCCamgMxo-BEiHlWFISawi5DK9HhXkFRiZgkA0H8T3uHqSROoShCqP7ujfR4LKR55jl1Auq1MOUppTUPidcVsQq77BHSVwFx0mvnCwteEKIoV4_ZEaO2onL8HJMrm60DhzMzDcBH9A4" alt="Motion Graphics kinetic typography display" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="8a563b35299f788f===../../images/service_motion_graphics.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-secondary text-[20px]" aria-hidden="true">animation</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Motion Graphics</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Creative Visual Animation, kinetic typography, and brand graphics.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-secondary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 4. 2D Animation -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-secondary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQmwfKCaPsxBbl_j9g4ioOz3ONQ9796ovul5FCQcX6s9-ov93-JyTRL99UPQPC0mtA82ZONCZ_8QD1EQ7lheOfZR2daXWYLWqaaWdDoFgd7iLAgv-ibswwFbMbA2wyrC2quZ3zyvHJZK6zTg5Q4G0_W8Aiu-rbHpIhwnD6dU639fk3tbbbcDKMcLTvrV8R1YTxFRplGDxABBpcgs_ec6-1zN-FwPiuZxLa84zMxuD9WoR0IqBSWxMR21F4vOM" alt="2D Animation pen display illustration" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="00a767aa8f75dfe0===../../images/service_2d_animation.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-secondary text-[20px]" aria-hidden="true">draw</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">2D Animation</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Animation &amp; Design — character, educational, and explainer videos.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-secondary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 5. Photography -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-secondary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAH9gXXJt31aTciuG9x-YbRtmnjWy-BUwF4Obp7eif838CqgW4JgaHlNAe-o7xeblP9wDp4Jb_fz55P6af2sM3YAMviBpfer79dYg_H7rjT05ZP_2aCWeE0eJ7FUTftKtyPgbvk4hAXnJOGbBxPDyybxXU7zxtyiwkyW76HW910-sXP36GpPc1ETBHslZy750C4rt2VeArYNvxNRSHWErv_ihSWZKa6Fm7W8CmS0c8C9O7UhyFpcO0XlXH89hk" alt="Editorial studio photography setup" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="e03fd051b0664b67===../../images/service_photography.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-secondary text-[20px]" aria-hidden="true">photo_camera</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Photography</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Creative Photography — editorial portraits and artistic compositions.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-secondary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 6. Color Grading -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-secondary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBruGINJ-pF2UQPr_6QXvJIxdkPlgXWzUmVKC0wj2rqgBeCVXtDX5KnwcVRr-fdP99-x8l49OfQt510epYfi50DQoSn7kBRdXaTr3ZM_pkp4-sniuMTJ9Xh3P0pNeHDME9fzbYEMptiIDi4m54-_DWIr3yiA91J-a1qYn6R3hSc3sr6eN6wTBRkNkeo9XZKsOIlnPDEZYpwqqArETUFD61mNQxKgeoVAdn5b1jgkkrWm8oWaOal65ghStmuMg0pMw" alt="Color Grading control panel suite" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="596697caaaed5356===../../images/service_color_grading.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-secondary text-[20px]" aria-hidden="true">palette</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Color Grading</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cinematic Color Correction, visual consistency, and mood enhancement.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-secondary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 7. Visual Effects (VFX) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl5UjS0wze3pDgV_SXNrE_OQN37FkHHs19W43GVJNs6gh2eFtHsupDVhWbAXIZpcEizndfiBqftZYMM9x700gVG5-Iw3o8jla0QiyJRqsRmKWGKmRdvSbUIq9Fx-5SdCnZUIdvRTzyyudgsPjpD56dyoFz1qNIu6kwAdARNVQSrtXHu2u0fSmS3IkivC5CT1HlIBGguqxjaT_C8xtB83tyWtgnlRl5z1CT_lcm12XPfvC7-g" alt="Visual Effects compositing workstation" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="d97fc871a0ba05a1===../../images/service_vfx.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">auto_fix_high</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Visual Effects (VFX)</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Visual Enhancement — compositing and green-screen replacement.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-primary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 8. Cinematography -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBV_gzplJM1y8uN6PlesLBJxotBUwrEkw6uABukrWSz1MHG3t3vLddxPUrx2E2Ri8S_XbHylyfXkewctHMecVTdRsSN0ePukCbiWWgKnurYtYZrS_H4_4YoE4Owjr703WJrwxjT4CzTk_AUVO2ed_cz7RqYXniNr2oYCojQtWsw6whEbIE7XHLRcIdPBlIiK60CWmIaTsIVRIusOXOWdf9Mt_rOzAoNJEiO7J9PK8BVe5Ny8DynNJb4AUdixDuoCVU" alt="Cinematography anamorphic camera rig" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="12fbcce0683fea62===../../images/service_cinematography.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">cinematic_blur</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Cinematography</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Camera &amp; Lighting — cinematic framing and visual direction.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-primary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 9. Ad Film Production -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB35do2c0bu4k39IHPeKW66gPpRErM5WqvivIzkbUfaL5sjSp5tn5ouQbTzszZwdCqTsM0SnvWcoQtfd-E0frZnMmruC0FGh0UDjppnvu1QU9j5rz5LgCkzaH7rMPp3ZnVXbhC5XJaIFkPQBog9z9vzzoXQBRkOIDRXHWZFB5QR7KTPvOOm9d-3qSjIJQrkYRSlnC5ZK31_HpIWYZn7YIStzTwIkq5CnaEaj_MXwM70sjXAyKcyHlPg2A" alt="Ad Film Production commercial studio set" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="d73fbbb5da6571d8===../../images/service_ad_film.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">campaign</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Ad Film Production</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Commercial &amp; Brand Videos built for lasting audience impact.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-primary mt-1"></span>
+              </div>
+            </article>
+
+            <!-- 10. Social Media Content -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container min-h-[340px] flex flex-col justify-end p-5 transition-colors duration-state-change hover:border-secondary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWgZ9OdRnXOXhIAMTZJ4o55GuTd3myqAQSlTQWAd9WJTpFok7FhA_B4JPhqvNu-dcwJdLhJa4vuOA3JT-NuZZnkublWeo80RDt2PEloE8cxjfu04EiUDlShGSkvlJ3ghFKKxzws0XNRZuKILx_pxBBOGPgeJ3e1IauoPh5n_OgQuLpYIXA6v0UWdOkR4qjKVIgqjD6nOUBwG1SDtuMxIpMeTnPspbg_V3FqwvLNLCdoamEC39sL_im5YMnzNQv" alt="Social Media Content vertical gimbal setup" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-state-change group-hover:scale-105" data-stitch-original-src="c711499090cd6d03===../../images/service_social_media.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/90 to-surface/40"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="material-symbols-outlined text-secondary text-[20px]" aria-hidden="true">smartphone</span>
+                <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Social Media Content</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Reels &amp; Digital Campaigns for Instagram, YouTube Shorts, and social.</p>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:text-secondary pt-1">
+                  <span data-design-text-token="label-md">Explore Service</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
+                </a>
+                <span class="w-10 h-1 rounded-full bg-secondary mt-1"></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Portfolio & Showreel -->
+      <section id="portfolio" class="py-section-lg border-t border-outline-variant bg-surface">
+        <div class="max-w-[1440px] mx-auto px-12 flex flex-col gap-12">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Portfolio &amp; Showreel</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Our Work Speaks.</h2>
+            </div>
+            <div role="tablist" aria-label="Portfolio Categories" class="flex flex-wrap items-center gap-2">
+              <button type="button" data-filter="all" class="portfolio-filter rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change">All</button>
+              <button type="button" data-filter="films" class="portfolio-filter rounded-full border border-outline bg-surface-container text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">Films</button>
+              <button type="button" data-filter="photography" class="portfolio-filter rounded-full border border-outline bg-surface-container text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">Photography</button>
+              <button type="button" data-filter="motion" class="portfolio-filter rounded-full border border-outline bg-surface-container text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">Motion Graphics</button>
+              <button type="button" data-filter="animation" class="portfolio-filter rounded-full border border-outline bg-surface-container text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">Animation</button>
+              <button type="button" data-filter="commercials" class="portfolio-filter rounded-full border border-outline bg-surface-container text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">Commercials</button>
+              <button type="button" data-filter="social" class="portfolio-filter rounded-full border border-outline bg-surface-container text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">Social Media</button>
+            </div>
+          </div>
+
+          <!-- Featured Showreel Player -->
+          <div class="relative overflow-hidden rounded-xl border border-outline-variant bg-surface-container min-h-[460px] flex items-end p-8 group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMvgAJtymkZgS-rg14o1zffOHO1PovmzQgwWeNVb931dMmgrsWKzHQDwpva-lekKxkJZogKOOpxVZ_dCoz81WW7nlHCt-ZtwIJAO94ejClf5QWB3nc02_e2V9CULfhhmKyEsdMc3_RGQljXiYZaw4wiuy7D2zUv4SdjugjV591vdt7QN_ZpDfsyPXzUwATTJ3BICKb8Wy399REaVcAmjl79CY_pVvsZcJviz4mp6EJ2-trQ7yNPUoUKVMY4THYpjDRJvk" alt="Nature of Beauty Studio Showreel Cover" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="f3a16008a081af54===../../images/portfolio_showreel_poster.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/85 to-surface/40"></div>
+            <div class="relative z-10 w-full flex items-end justify-between gap-6">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Featured Showreel · Sample Placeholder</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Studio Cinema &amp; Visual Storytelling Reel</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sample showreel placeholder — ready for final studio master upload.</p>
+              </div>
+              <button type="button" onclick="openShowreelModal()" class="shrink-0 inline-flex items-center gap-3 rounded-full bg-primary text-on-primary px-6 py-3 font-label text-label-lg hover:scale-[1.03] transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_circle</span>
+                <span data-design-text-token="label-lg">Play Showreel</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sample Portfolio Grid -->
+          <div class="grid grid-cols-3 gap-6">
+            <article data-category="photography" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" onclick="openProjectModal(&#39;Editorial Portrait Series (Sample)&#39;, &#39;Photography · Color Grading&#39;, &#39;Sample editorial photography placeholder awaiting final studio portfolio upload.&#39;, &#39;../../images/portfolio_sample_1.jpg&#39;)" class="portfolio-item group cursor-pointer rounded-lg border border-outline-variant bg-surface-container overflow-hidden transition-colors duration-state-change hover:border-primary">
+              <div class="overflow-hidden h-64">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDkh06crciJ88noSRVVWw_t5KAt5u-hoZIpJiR1_ur5RiVLyXM37wYoXjHM1ttFBr7FLGcvtXa-_-7PakJ5R-sf7W3MJlE4vCsDtiu42dGc744u_q-EIt8r1ce-DYJsbfjinXYTcTEcehwhmzqLIhVuAbqPAaHoEgYs4obQFmpe2fPXEEPkE_LHRo6yMQKTPqbk-T9HtyV1e1R7vkorWKusJE_fJM5Rusc205BPHKssUeHPQwiG93pXtgdnw" alt="Sample Editorial Portrait" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="70f56ffe88af70e9===../../images/portfolio_sample_1.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Photography · Sample Media</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Editorial Portrait Series</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sample placeholder — click to preview project detail layout.</p>
+              </div>
+            </article>
+
+            <article data-category="films commercials" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" onclick="openProjectModal(&#39;Brand Film Showcase (Sample)&#39;, &#39;Cinematography · Ad Film Production&#39;, &#39;Sample commercial film placeholder awaiting final studio portfolio upload.&#39;, &#39;../../images/portfolio_sample_2.jpg&#39;)" class="portfolio-item group cursor-pointer rounded-lg border border-outline-variant bg-surface-container overflow-hidden transition-colors duration-state-change hover:border-primary">
+              <div class="overflow-hidden h-64">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJrjsxPqLYJXcnTMbLxOlyv3V2sZkEHQSrb5MTeL3oy-rxAIqejuV6coTXBgAvi96Pv2dA04bJC2plma47ibC_wlP_U31cWJiXEZmgEKLG7cR0r20GJe2pz-0PMbrikvmu10jP0S2WRczPPev8s5WKdckHzk2zqqAs7lXsBM2_Xknpf7PRvChDEqjcIVdK470qne3F2_8A7jwJDrTojU4_aby6tU_c_-sEDGeLVqvzc-74neaPi-cVz8RoDQ" alt="Sample Brand Film Still" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="d2e4a071195f3cbb===../../images/portfolio_sample_2.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Films · Commercials · Sample Media</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Architectural Brand Film</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sample placeholder — click to preview project detail layout.</p>
+              </div>
+            </article>
+
+            <article data-category="motion animation social" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" onclick="openProjectModal(&#39;Kinetic Brand Identity (Sample)&#39;, &#39;Motion Graphics · 2D Animation · Social Media&#39;, &#39;Sample motion graphics placeholder awaiting final studio portfolio upload.&#39;, &#39;../../images/portfolio_sample_3.jpg&#39;)" class="portfolio-item group cursor-pointer rounded-lg border border-outline-variant bg-surface-container overflow-hidden transition-colors duration-state-change hover:border-primary">
+              <div class="overflow-hidden h-64">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOTYldfCLADtyCzi0QnE8bge0pZKuzFcg8ebg8n-sm4b6K6Bx1EgmO533C-oKhgmYTmA4knQUW9H45PF8EfHnmhOOSoFp5Yr_CdMELe1XFwnxB9gL61ozjUivNgZ3TFaS49fd5wwDlGSCeZM-1Q-C9dfytwHpWVnzZNtcjSenkLpJNK6HGsS0rPuzv3s4IvbKJjdv9YF6F7vGfxno5TryUU-Ilcon5S199NqdMMElJIaEltFpYs0wWD4uJ5w" alt="Sample Motion Graphics Frame" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="74a834f916c50fc1===../../images/portfolio_sample_3.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Motion Graphics · Sample Media</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Kinetic Brand Identity</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sample placeholder — click to preview project detail layout.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Our Creative Process -->
+      <section id="process" class="py-section-lg border-t border-outline-variant bg-surface-container-low">
+        <div class="max-w-[1440px] mx-auto px-12 flex flex-col gap-12">
+          <div class="flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Our Creative Process</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">From Concept to Creation.</h2>
+          </div>
+
+          <div class="grid grid-cols-5 gap-6">
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">01</span>
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">explore</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Discover</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Understand the client&#39;s vision.</p>
+            </article>
+
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">02</span>
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">lightbulb</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Conceptualise</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Develop ideas and creative direction.</p>
+            </article>
+
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">03</span>
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">videocam</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Produce</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Capture and create high-quality visual content.</p>
+            </article>
+
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">04</span>
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">tune</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Refine</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Edit, animate, grade and perfect the project.</p>
+            </article>
+
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">05</span>
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">verified</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Deliver</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Provide the final professional content.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Why Choose Us -->
+      <section id="why-us" class="py-section-lg border-t border-outline-variant bg-surface">
+        <div class="max-w-[1440px] mx-auto px-12 grid grid-cols-12 gap-12 items-start">
+          <div class="col-span-5 flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Why Choose Us</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">Built for Creativity. Driven by Quality.</h2>
+          </div>
+
+          <div class="col-span-7 grid grid-cols-2 gap-6">
+            <div class="border-t border-outline pt-5 flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">apartment</span>
+              <p data-design-text-token="body-lg" class="font-title text-body-lg text-on-surface">Complete creative solutions under one roof</p>
+            </div>
+            <div class="border-t border-outline pt-5 flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">movie_filter</span>
+              <p data-design-text-token="body-lg" class="font-title text-body-lg text-on-surface">Cinematic visual storytelling</p>
+            </div>
+            <div class="border-t border-outline pt-5 flex items-start gap-3">
+              <span class="material-symbols-outlined text-secondary text-[22px] shrink-0" aria-hidden="true">design_services</span>
+              <p data-design-text-token="body-lg" class="font-title text-body-lg text-on-surface">Customised creative concepts</p>
+            </div>
+            <div class="border-t border-outline pt-5 flex items-start gap-3">
+              <span class="material-symbols-outlined text-secondary text-[22px] shrink-0" aria-hidden="true">workflow</span>
+              <p data-design-text-token="body-lg" class="font-title text-body-lg text-on-surface">Professional production workflow</p>
+            </div>
+            <div class="border-t border-outline pt-5 flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">visibility</span>
+              <p data-design-text-token="body-lg" class="font-title text-body-lg text-on-surface">Attention to visual detail</p>
+            </div>
+            <div class="border-t border-outline pt-5 flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">devices</span>
+              <p data-design-text-token="body-lg" class="font-title text-body-lg text-on-surface">Content tailored to different platforms</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Client Testimonials (Verified Google Reviews Integration Placeholder) -->
+      <section id="testimonials" class="py-section-lg border-t border-outline-variant bg-surface-container-low">
+        <div class="max-w-[1440px] mx-auto px-12 flex flex-col gap-10">
+          <div class="flex items-end justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Client Testimonials</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Verified Client Reviews.</h2>
+            </div>
+            <a href="https://www.google.com/search?sca_esv=7a509275047593f5&amp;biw=1920&amp;bih=911&amp;sxsrf=AKL5yDjgtZdn6wTzNY9CEVr57rIWP8ikIw%3A1796792959182&amp;q=Nature%20of%20beauty%20studio&amp;stick=H4sIAAAAAAAAAONgU1I1qDBOSkw1SEk1NDJNTElMskyzMqgwMTI1MLdISTY1TkkyNDFLXcQq7pdYUlqUqpCfppCUmlhaUqlQXFKakpkPAOpeAr5DAAAA&amp;mat=CfhfMjMQSwzP&amp;ved=2ahUKEwid_MOwx8WYAxV1RmwGHR84DR4QrMcEegQIHRAC" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full border border-outline bg-surface-container text-on-surface px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">reviews</span>
+              <span data-design-text-token="label-lg">View Google Reviews</span>
+            </a>
+          </div>
+
+          <div class="rounded-xl border border-outline-variant bg-surface-container p-12 flex flex-col items-center text-center gap-6">
+            <span class="material-symbols-outlined text-secondary text-[44px]" aria-hidden="true">format_quote</span>
+            <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface max-w-2xl text-balance">
+              Verified Google Reviews Feed — Connect Nature of Beauty Studio&#39;s Google Business Profile to display authentic client testimonials here.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-xl">
+              This section is reserved exclusively for verified client reviews from Google. No fictional testimonials or ratings are displayed.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Contact & Project Enquiry -->
+      <section id="contact" class="py-section-lg border-t border-outline-variant bg-surface">
+        <div class="max-w-[1440px] mx-auto px-12 grid grid-cols-12 gap-12 items-start">
+          <div class="col-span-5 flex flex-col gap-8">
+            <div class="flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Contact &amp; Enquiry</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">Let&#39;s Create Something Extraordinary.</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Have an idea? Let&#39;s turn it into a visual experience worth remembering.
+              </p>
+            </div>
+
+            <div class="rounded-lg border border-outline-variant bg-surface-container p-6 flex flex-col gap-4">
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">location_on</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Nature of Beauty Studio</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Nekkundi Dommasandra, Varthur Main Road, Bengaluru, Karnataka – 560087, India.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="https://wa.me/917411693330" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-surface-container-high border border-outline px-4 py-2.5 font-label text-label-lg text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">WhatsApp Enquiry</span>
+                </a>
+                <a href="tel:+917411693330" class="inline-flex items-center gap-2 rounded-full bg-surface-container-high border border-outline px-4 py-2.5 font-label text-label-lg text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                  <span data-design-text-token="label-lg">Call Now</span>
+                </a>
+                <a href="https://www.google.com/search?sca_esv=7a509275047593f5&amp;biw=1920&amp;bih=911&amp;sxsrf=AKL5yDjgtZdn6wTzNY9CEVr57rIWP8ikIw%3A1796792959182&amp;q=Nature%20of%20beauty%20studio&amp;stick=H4sIAAAAAAAAAONgU1I1qDBOSkw1SEk1NDJNTElMskyzMqgwMTI1MLdISTY1TkkyNDFLXcQq7pdYUlqUqpCfppCUmlhaUqlQXFKakpkPAOpeAr5DAAAA&amp;mat=CfhfMjMQSwzP&amp;ved=2ahUKEwid_MOwx8WYAxV1RmwGHR84DR4QrMcEegQIHRAC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-surface-container-high border border-outline px-4 py-2.5 font-label text-label-lg text-on-surface hover:border-secondary hover:text-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions</span>
+                  <span data-design-text-token="label-lg">Get Directions</span>
+                </a>
+              </div>
+
+              <div class="border-t border-outline-variant pt-4 flex flex-col gap-1">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Phone: +91 74116 93330</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Email: [hello@natureofbeautystudio.in]</span>
+              </div>
+            </div>
+
+            <!-- Google Maps Integration Placeholder -->
+            <div class="rounded-lg border border-outline-variant bg-surface-container p-6 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">map</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Studio Map Location</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Varthur Main Road · Bengaluru 560087</span>
+                </div>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Maps Embed Slot</span>
+            </div>
+          </div>
+
+          <form class="col-span-7 rounded-xl border border-outline-variant bg-surface-container p-8 grid grid-cols-2 gap-6" onsubmit="event.preventDefault(); showEnquiryConfirmation();">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Full Name</span>
+              <input type="text" required placeholder="Your full name" class="w-full rounded bg-surface-container-high border border-outline px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email Address</span>
+              <input type="email" required placeholder="you@company.com" class="w-full rounded bg-surface-container-high border border-outline px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Phone Number</span>
+              <input type="tel" required placeholder="+91 98XXX XXXXX" class="w-full rounded bg-surface-container-high border border-outline px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Select Service</span>
+              <select class="w-full rounded bg-surface-container-high border border-outline px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                <option>Cinematography</option>
+                <option>Ad Film Production</option>
+                <option>Video Editing</option>
+                <option>Videography</option>
+                <option>Motion Graphics</option>
+                <option>2D Animation</option>
+                <option>Photography</option>
+                <option>Color Grading</option>
+                <option>Visual Effects (VFX)</option>
+                <option>Social Media Content</option>
+              </select>
+            </label>
+
+            <label class="col-span-2 flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Estimated Budget</span>
+              <select class="w-full rounded bg-surface-container-high border border-outline px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                <option>Under ₹50,000</option>
+                <option>₹50,000 – ₹1,50,000</option>
+                <option>₹1,50,000 – ₹5,00,000</option>
+                <option>₹5,00,000+</option>
+              </select>
+            </label>
+
+            <label class="col-span-2 flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Project Description</span>
+              <textarea rows="4" required placeholder="Tell us about your project, timeline, and creative goals..." class="w-full rounded bg-surface-container-high border border-outline px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+            </label>
+
+            <div class="col-span-2 flex items-center justify-between gap-4 pt-2">
+              <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-8 py-3.5 font-label text-label-lg transition-transform duration-state-change hover:scale-[1.02] focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Let&#39;s Start Creating</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+              <span id="form-status" class="font-body text-body-sm text-secondary hidden">Thank you! Your enquiry has been recorded.</span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-low py-16">
+      <div class="max-w-[1440px] mx-auto px-12 grid grid-cols-12 gap-8 pb-12 border-b border-outline-variant">
+        <div class="col-span-4 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-8 rounded-full border border-primary flex items-center justify-center bg-surface-container">
+              <span class="material-symbols-outlined text-primary text-[16px]" aria-hidden="true">camera</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Nature of Beauty Studio</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary">Capturing Beauty. Creating Stories.</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Nekkundi Dommasandra, Varthur Main Road, Bengaluru, Karnataka – 560087, India.</p>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Navigation</span>
+          <a href="#hero" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Home</a>
+          <a href="#about" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">About Us</a>
+          <a href="#services" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Services</a>
+          <a href="#portfolio" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Portfolio</a>
+          <a href="#process" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Our Process</a>
+          <a href="#contact" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Contact</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Services</span>
+          <a href="#services" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Cinematography &amp; Ad Films</a>
+          <a href="#services" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Video Editing &amp; Color Grading</a>
+          <a href="#services" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Photography &amp; Videography</a>
+          <a href="#services" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Motion Graphics &amp; 2D Animation</a>
+          <a href="#services" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">VFX &amp; Social Media Content</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Connect (Placeholders)</span>
+          <a href="#instagram" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Instagram</a>
+          <a href="#youtube" class="font-body text-body-sm text-on-surface-variant hover:text-primary">YouTube</a>
+          <a href="#facebook" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Facebook</a>
+          <a href="#linkedin" class="font-body text-body-sm text-on-surface-variant hover:text-primary">LinkedIn</a>
+          <a href="https://www.google.com/search?sca_esv=7a509275047593f5&amp;biw=1920&amp;bih=911&amp;sxsrf=AKL5yDjgtZdn6wTzNY9CEVr57rIWP8ikIw%3A1796792959182&amp;q=Nature%20of%20beauty%20studio&amp;stick=H4sIAAAAAAAAAONgU1I1qDBOSkw1SEk1NDJNTElMskyzMqgwMTI1MLdISTY1TkkyNDFLXcQq7pdYUlqUqpCfppCUmlhaUqlQXFKakpkPAOpeAr5DAAAA&amp;mat=CfhfMjMQSwzP&amp;ved=2ahUKEwid_MOwx8WYAxV1RmwGHR84DR4QrMcEegQIHRAC" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface-variant hover:text-secondary">Google Maps</a>
+        </div>
+      </div>
+
+      <div class="max-w-[1440px] mx-auto px-12 pt-8 flex items-center justify-between gap-4">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 Nature of Beauty Studio. All rights reserved.</span>
+        <a href="#privacy" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Privacy Policy</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Showreel / Project Detail Modal -->
+  <div id="preview-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-surface/90 p-8" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="max-w-3xl w-full rounded-xl border border-outline bg-surface-container overflow-hidden flex flex-col">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-outline-variant">
+        <div class="flex flex-col">
+          <span id="modal-subtitle" class="font-label text-label-md text-secondary uppercase">Studio Showreel</span>
+          <h3 id="modal-title" class="font-headline text-headline-sm text-on-surface">Showreel Preview</h3>
+        </div>
+        <button type="button" onclick="closePreviewModal()" aria-label="Close modal" class="w-10 h-10 rounded-full border border-outline flex items-center justify-center text-on-surface hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-6 flex flex-col gap-4">
+        <img id="modal-image" src="https://lh3.googleusercontent.com/aida/ALJJyrCMvgAJtymkZgS-rg14o1zffOHO1PovmzQgwWeNVb931dMmgrsWKzHQDwpva-lekKxkJZogKOOpxVZ_dCoz81WW7nlHCt-ZtwIJAO94ejClf5QWB3nc02_e2V9CULfhhmKyEsdMc3_RGQljXiYZaw4wiuy7D2zUv4SdjugjV591vdt7QN_ZpDfsyPXzUwATTJ3BICKb8Wy399REaVcAmjl79CY_pVvsZcJviz4mp6EJ2-trQ7yNPUoUKVMY4THYpjDRJvk" alt="Preview" class="w-full h-80 object-cover rounded-lg" data-stitch-original-src="f3a16008a081af54===../../images/portfolio_showreel_poster.jpg">
+        <p id="modal-desc" class="font-body text-body-md text-on-surface-variant">Sample showreel media placeholder. Upload your studio showreel video file to activate playback.</p>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="f3a16008a081af54===../../images/portfolio_showreel_poster.jpg">
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        header.classList.remove('bg-transparent', 'border-transparent');
+        header.classList.add('bg-surface', 'border-outline-variant');
+      } else {
+        header.classList.add('bg-transparent', 'border-transparent');
+        header.classList.remove('bg-surface', 'border-outline-variant');
+      }
+    });
+
+    document.querySelectorAll('.portfolio-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.portfolio-filter').forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('border', 'border-outline', 'bg-surface-container', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('border', 'border-outline', 'bg-surface-container', 'text-on-surface-variant');
+
+        document.querySelectorAll('.portfolio-item').forEach(item => {
+          const cats = item.getAttribute('data-category');
+          if (filter === 'all' || cats.includes(filter)) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    function openShowreelModal() {
+      document.getElementById('modal-subtitle').textContent = 'Featured Showreel · Sample Placeholder';
+      document.getElementById('modal-title').textContent = 'Nature of Beauty Studio — Cinema Showreel';
+      document.getElementById('modal-image').src = 'https://lh3.googleusercontent.com/aida/ALJJyrCMvgAJtymkZgS-rg14o1zffOHO1PovmzQgwWeNVb931dMmgrsWKzHQDwpva-lekKxkJZogKOOpxVZ_dCoz81WW7nlHCt-ZtwIJAO94ejClf5QWB3nc02_e2V9CULfhhmKyEsdMc3_RGQljXiYZaw4wiuy7D2zUv4SdjugjV591vdt7QN_ZpDfsyPXzUwATTJ3BICKb8Wy399REaVcAmjl79CY_pVvsZcJviz4mp6EJ2-trQ7yNPUoUKVMY4THYpjDRJvk';
+      document.getElementById('modal-desc').textContent = 'Sample showreel media placeholder. Connect your final 4K studio showreel video here.';
+      const m = document.getElementById('preview-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function openProjectModal(title, services, desc, img) {
+      document.getElementById('modal-subtitle').textContent = services;
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-image').src = img;
+      document.getElementById('modal-desc').textContent = desc;
+      const m = document.getElementById('preview-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closePreviewModal() {
+      const m = document.getElementById('preview-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function showEnquiryConfirmation() {
+      document.getElementById('form-status').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Nature of Beauty Studio",
+  "description": "Multidisciplinary creative production studio in Bengaluru specializing in filmmaking, cinematography, photography, motion graphics, 2D animation, color grading, and VFX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
